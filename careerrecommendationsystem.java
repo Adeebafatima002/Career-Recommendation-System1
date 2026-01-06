@@ -4,7 +4,7 @@ public class CareerRecommendationSystem {
     public static void main(String[] args) {
 
         Scanner s = new Scanner(System.in);
-        int studentCount = 5;
+        int studentCount = 8;
 
         while (studentCount > 0) {
 
